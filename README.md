@@ -4,7 +4,7 @@
 
 Windows版は無料です。ZIPを展開し、書き込み可能なフォルダーで `Michishirube.exe` を開いてください。WebView2 Runtimeを使います。
 
-[配布ページ](https://github.com/michishirube-app/michishirube-windows/releases) · [v0.5.11のZIPをダウンロード](https://github.com/michishirube-app/michishirube-windows/releases/download/v0.5.11/michishirube-windows-0.5.11.zip)
+[配布ページ](https://github.com/michishirube-app/michishirube-windows/releases) · [v0.5.12のZIPをダウンロード](https://github.com/michishirube-app/michishirube-windows/releases/download/v0.5.12/michishirube-windows-0.5.12.zip)
 
 開いているタブでは「このタブの道すじ」から、閉じたタブで見たページは「全履歴」から探せます。閲覧履歴、ブックマーク、設定、Cookie、キャッシュは、実行ファイルの隣にある `data` フォルダーに保存します。
 
